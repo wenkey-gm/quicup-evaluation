@@ -62,7 +62,7 @@ openssl req -x509 -newkey rsa:4096 -keyout config/secrets/server.key -out config
 
 1. Clone repository with submodules:
 ```bash
-git clone https://gitlab.cs.fau.de/qa75ruzo/quicup_project.git
+git clone https://github.com/wenkey-gm/quicup-evaluation
 cd quicup_project
 ```
 
